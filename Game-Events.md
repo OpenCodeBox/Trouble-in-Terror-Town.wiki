@@ -1,10 +1,9 @@
 ## General use case
 
-Game Events in TTTSC are used to move data between objects and minimalize spaghetti code.
+Game Events in TTTSC are used to move data between objects and minimalize spaghetti code, Game Events can also be used by modders to create hooks for certain interactions.
 
 &nbsp;
 &nbsp;
----
 &nbsp;
 ## Usage
 
