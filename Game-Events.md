@@ -1,9 +1,10 @@
 ## General use case
 
 Game Events in TTTSC are used to move data between objects and minimalize spaghetti code.
-
+&nbsp;
+&nbsp;
 ---
-
+&nbsp;
 ## Usage
 
 ### Adding a Game Event Manager (GEM)
