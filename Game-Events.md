@@ -141,7 +141,7 @@ GEDS is a ScriptableObject and it can be created by right-clicking in the projec
 
 ---
 
-## Using data from a Game Event Data Set (GEDS)
+### Using data from a Game Event Data Set (GEDS)
 
 &nbsp;
 
